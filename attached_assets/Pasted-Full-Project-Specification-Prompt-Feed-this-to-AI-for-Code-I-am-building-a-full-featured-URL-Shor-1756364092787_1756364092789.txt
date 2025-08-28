@@ -1,0 +1,188 @@
+Full Project Specification Prompt (Feed this to AI for Code)
+
+I am building a full-featured URL Shortener web application with the following requirements.
+Please generate the complete codebase (backend + frontend) according to this specification.
+
+Core Functionality
+
+User Authentication
+
+Register, login, logout with secure authentication.
+
+Token-based session management.
+
+Passwords hashed securely.
+
+URL Shortening
+
+Authenticated users can shorten URLs.
+
+Each shortened URL has a unique identifier or custom alias.
+
+Option to set an expiry date (after which the link is invalid).
+
+Option to password protect a link.
+
+Redirection
+
+Visiting a short URL should redirect to the original.
+
+If password-protected, user must enter password first.
+
+If expired, return an “expired link” message.
+
+Visit Tracking
+
+Every visit is stored with: timestamp, IP, country, device, referrer.
+
+This is stored in a dedicated Visit collection (not inside the URL record).
+
+Analytics & Dashboard
+
+Per-URL Analytics
+
+Total clicks.
+
+Daily/weekly/monthly visit counts.
+
+Top referrers.
+
+Top countries.
+
+Device breakdown (mobile/desktop).
+
+User Dashboard
+
+Show all URLs created by the logged-in user.
+
+Show analytics (charts, tables) for each URL.
+
+Ability to delete, update expiry, or regenerate alias.
+
+Real-time Updates
+
+When a link is visited, analytics update in real-time on the dashboard.
+
+Advanced Features
+
+Custom Alias
+
+User may request a specific short code (unique check required).
+
+QR Codes
+
+Generate QR code for each shortened URL.
+
+Tags & Filtering
+
+Users can add tags to links.
+
+Dashboard can filter URLs by tag.
+
+Safe Browsing
+
+Check destination URLs against a blacklist.
+
+Mark unsafe URLs and block redirection.
+
+Monetization & Plans
+
+Free Plan
+
+Users can shorten up to a fixed number of URLs.
+
+Limited analytics (basic click counts only).
+
+Pro Plan
+
+Unlimited URLs.
+
+Full analytics dashboard.
+
+QR code, password protection, expiry, tags.
+
+Team/Organization Plan
+
+Organizations can invite members.
+
+Shared dashboards for team analytics.
+
+Payments
+
+Integration with a payment gateway.
+
+Webhooks to confirm subscription.
+
+Store invoices/payment history.
+
+Developer API
+
+API Keys
+
+Users can generate/revoke API keys.
+
+Use x-api-key header for programmatic access.
+
+Endpoints
+
+Create shortened URL.
+
+Get analytics.
+
+Manage account.
+
+Documentation
+
+Auto-generated API docs.
+
+Security
+
+Input validation everywhere.
+
+Centralized error handling.
+
+Rate limiting on sensitive endpoints.
+
+CSRF/XSS protections.
+
+Enforce HTTPS-only cookies.
+
+Frontend
+
+Pages
+
+Register / Login.
+
+Home / Dashboard.
+
+Create URL form (with expiry, password, tags, alias options).
+
+Analytics view with charts and tables.
+
+Payment / Subscription management.
+
+UI
+
+Responsive design.
+
+Charts for analytics.
+
+Real-time updates for visit counts.
+
+Extras
+
+Show QR code for each URL.
+
+Copy-to-clipboard button.
+
+Share link option.
+
+Extras (Optional but Nice-to-Have)
+
+Chrome extension to shorten current tab.
+
+Bulk import/export URLs.
+
+UTM builder for marketers.
+
+Custom branded domains.
